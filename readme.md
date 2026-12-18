@@ -3,9 +3,11 @@
 Навайбкожен бесплатным Gemin на Python
 
 Из зависимтостей надо установить reques
+
 `pip install request`
 
 если ошибка и вы не умеете читать то
+
 `pip install request --break-system-packages`
 
 Все файлы загруженные с двача будут распределенны в папки video,photos и other.
